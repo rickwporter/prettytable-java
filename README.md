@@ -24,7 +24,35 @@ Here's an example of the standard **text** output:
 +------------+----------+------------+
 ```
 
-The `PrettyTable` class handles a table as shown above. The `TableBuilder` class can be used to turn a `Map` or `List` object into a `PrettyTable`. `DisplayBuilder` also renders similar data types directly to a string with special handling for **json** and **yaml**.
+## Installation
+
+The library needs Java 8 or newer. Release `1.3.0` is published to [Maven Central](https://repo1.maven.org/maven2/io/github/rickwporter/prettytable/1.3.0/).
+
+### Maven
+
+```xml
+<dependency>
+    <groupId>io.github.rickwporter</groupId>
+    <artifactId>prettytable</artifactId>
+    <version>1.3.0</version>
+</dependency>
+```
+
+### Gradle
+
+```kotlin
+dependencies {
+    implementation("io.github.rickwporter:prettytable:1.3.0")
+}
+```
+
+The same coordinates are also published to [GitHub Packages](https://github.com/rickwporter/prettytable-java/packages). Add `https://maven.pkg.github.com/rickwporter/prettytable-java` as a repository and authenticate with a GitHub token that can read packages.
+
+To install a build of this repository into your local Maven repository, run `mvn install`.
+
+## Usage
+
+The `PrettyTable` class handles a table as shown in the overview. The `TableBuilder` class can be used to turn a `Map` or `List` object into a `PrettyTable`. `DisplayBuilder` also renders similar data types directly to a string with special handling for **json** and **yaml**.
 
 ## PrettyTable Usage
 Here are the basics for how to create a `PrettyTable` as shown above:
